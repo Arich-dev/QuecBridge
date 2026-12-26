@@ -1,0 +1,6 @@
+id=quecbridge
+name=QuecBridge · EC200A
+version=0.1.2
+versionCode=102
+author=QuecBridge
+description=Pixel 8a · USB Radio HAL и голос. Действие — запустить или остановить. Требуется активный KernelSU и защита Exynos.
